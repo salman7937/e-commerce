@@ -1,0 +1,7 @@
+# Dependency directories
+node_modules/
+
+# Other common ignores (optional)
+.DS_Store
+.env
+npm-debug.log
